@@ -15,8 +15,8 @@ let package = Package(
   targets: [
     .binaryTarget(
       name: "NestAdsPartnerCore",
-      url: "https://github.com/wisebirds/nestads-partner-ios-sdk-core/releases/download/1.3.0/NestAdsPartnerCore.xcframework.zip",
-      checksum: "953494e473d253b5ea259c7d98368c5a6e809fb38a3d399ce4cf00fde2143188"
+      url: "https://github.com/wisebirds/nestads-partner-ios-sdk-core/releases/download/1.4.0/NestAdsPartnerCore.xcframework.zip",
+      checksum: "86279a88ab98cca75c922ae3261f1318e4d71851aaf584c683b2aad6a3158ec1"
     )
   ]
 )
